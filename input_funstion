@@ -1,5 +1,5 @@
 # input funstion 
-'''name = input(" enter your name:-")
+name = input(" enter your name:-")
 age = input("enter your age:-")
 print("welcom", name)
 print("your age is", age)
@@ -18,8 +18,7 @@ print("area", side ** 2)# solve
 
 a = float(input("enter first number:-"))
 b = float(input("enter scend number:-"))
-c = float(input("enter therd number :-"))
-print("average", (a + b + c )//3)  # solve'''
+print("average", (a + b + c )//2)  # solve
 # queation num 3 :- to input 2 int number a and b if not print false.
 
 a = int (input (" enter first number :-"))
