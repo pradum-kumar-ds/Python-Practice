@@ -1,4 +1,4 @@
-'''seq = range(5)
+seq = range(5)
 for i in seq :
     print(i)
 print("loop end")
@@ -40,7 +40,7 @@ n = 5
 sum = 0
 for i in range(1, n+1) :
     sum += i
-print("total sum", sum)'''
+print("total sum", sum)
 
 # WAP to find the factorial of first n number.(using for)
 
