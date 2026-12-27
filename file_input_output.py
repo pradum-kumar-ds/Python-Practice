@@ -1,0 +1,5 @@
+f = open("amar_pradum", "r")
+data = f.read(21)
+print(data)
+print(type(data))
+f.close()
